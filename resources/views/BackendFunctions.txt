@@ -1,0 +1,48 @@
+
+Dashboard and Authentication
+----------------------------
+1. dashboard()               - Shows admin dashboard with book, category, and borrow stats.
+2. login()                   - Displays the admin login page.
+3. logout()                  - Logs out admin and clears session.
+4. loggedIn(Request)         - Handles login authentication and session setting.
+
+Category Management
+-------------------
+5. Category()                - Shows form to add a new category.
+6. CategoryStore(Request)    - Stores new category to database.
+7. CategoryList()            - Lists all categories.
+8. CategoryEdit($id)         - Loads category data for editing.
+9. CategoryUpdate(Request)   - Updates existing category information.
+10. CategoryStatus($id)      - Toggles category active/inactive status.
+11. CategoryDelete($id)      - Deletes a category.
+
+Author Management
+-----------------
+12. AddAuthor()              - Displays form to add a new author.
+13. StoreAuthor(Request)     - Stores new author in database.
+14. AuthorList()             - Lists all authors.
+15. AuthorDelete($id)        - Deletes an author.
+
+Book Management
+---------------
+16. AddBook()                - Shows book creation form with categories/authors.
+17. BookStore(Request)       - Validates and stores book with image.
+18. BookList()               - Lists all books.
+19. BookEdit($id)            - Loads book data for editing.
+20. BookUpdate(Request, $id) - Updates book details and optionally image.
+21. BookDelete($id)          - Deletes a book.
+22. BookStatus($id)          - Toggles book status.
+23. clearAllBooks()          - Deletes all books from the database.
+
+Borrow Request Management
+-------------------------
+24. Borrow()                 - Shows all borrow requests with book/author info.
+25. Approved($id)            - Approves request and reduces book quantity.
+26. Returned($id)            - Marks as returned and increases book quantity.
+27. Rejected($id)            - Marks borrow request as rejected.
+
+User Management
+---------------
+28. Users()                  - Lists all users.
+29. UserDelete($id)          - Deletes a user.
+30. UserStatus($id)          - Toggles user account status.

@@ -1,0 +1,29 @@
+FrontendController - Function Summary
+========================================
+
+Index(): Displays the homepage with all active books and categories.
+
+Explore(): Displays all active books with categories in explore view.
+
+CategoryData(): Displays books under a selected category.
+
+search(): Searches books by title and returns paginated results.
+
+BookDetail(): Displays the detailed page for a specific book.
+
+Login(): Displays the login form or redirects if already logged in.
+
+Signup(): Displays the signup form.
+
+Register(): Handles user registration and saves data in database.
+
+LoggedIn(): Validates user login credentials and creates session.
+
+Logout(): Clears user session and logs out.
+
+Request(): Shows all borrow requests made by the logged-in user.
+
+ApplyBorrow(): Handles the borrow request submission.
+
+Cancel(): Cancels a borrow request by changing its status to 'Cancelled'.
+
